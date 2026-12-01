@@ -79,6 +79,15 @@ Users can deposit ETH and earn interest.
 
 Users can borrow ETH by providing collateral.
 
+<img width="1919" height="885" alt="image" src="https://github.com/user-attachments/assets/e84e734c-d7af-4754-b0d5-4461c84c8d26" />
+
+<img width="1919" height="882" alt="image" src="https://github.com/user-attachments/assets/1f93f8fa-054e-4140-b2ee-8c3350046657" />
+
+<img width="1917" height="879" alt="image" src="https://github.com/user-attachments/assets/29b93192-5589-4453-aaf5-d844664a5296" />
+
+<img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/53033ede-ff50-45a3-b298-3e3535d3c264" />
+
+<img width="1919" height="883" alt="image" src="https://github.com/user-attachments/assets/6a2bb652-6e9f-47ad-9042-ccc6ec7159ff" />
 
 If collateral < 150% of borrowed amount, liquidators can seize the collateral.
 
